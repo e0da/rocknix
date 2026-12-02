@@ -1,0 +1,45 @@
+{
+  "arch": "arm64",
+  "base": "ea676eaa83098f90fc7e383672c03be82ca325d2",
+  "clean": true,
+  "command": [
+    "python3",
+    "scripts/check-local.py"
+  ],
+  "head": "c1a540d52fb6d405cbe57170cd8e4cfc66e8aceb",
+  "history_checks": [
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "ea676eaa83098f90fc7e383672c03be82ca325d2",
+        "c1a540d52fb6d405cbe57170cd8e4cfc66e8aceb"
+      ],
+      "result": 0
+    },
+    {
+      "command": [
+        "gitleaks",
+        "git",
+        "--redact=100",
+        "--no-banner",
+        "--log-opts=ea676eaa83098f90fc7e383672c03be82ca325d2..c1a540d52fb6d405cbe57170cd8e4cfc66e8aceb"
+      ],
+      "result": 0
+    }
+  ],
+  "host": "aero",
+  "platform": "Darwin",
+  "prepare": [],
+  "profile": "e0da-local-v1",
+  "result": 0,
+  "tested_head": "c1a540d52fb6d405cbe57170cd8e4cfc66e8aceb",
+  "tools": {
+    "bash --version": "GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin25.6.0)\nCopyright (C) 2025 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\n\nThis is free software; you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.",
+    "gitleaks version": "8.30.1",
+    "make --version": "GNU Make 3.81\nCopyright (C) 2006  Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.\nThere is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A\nPARTICULAR PURPOSE.\n\nThis program built for i386-apple-darwin11.3.0"
+  },
+  "tree": "a946edad519623e52fcc1e62eb10d5c99723cc03",
+  "verified_at": "2026-12-02T01:33:38.512421+00:00"
+}
